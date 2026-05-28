@@ -43,7 +43,7 @@ Run the development server:
 npm run dev
 ```
 
-## Live Demo
+## Live Demo [View Live App] (https://tasknova-to-do-list-n4h7.bolt.host)
 
 Add your deployed app link here.
 
